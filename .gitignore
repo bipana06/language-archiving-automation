@@ -16,6 +16,7 @@ yarn-error.log*
 .env
 *.local
 /venv/
+/myenv/
 
 # Editors and IDEs
 *.swp
